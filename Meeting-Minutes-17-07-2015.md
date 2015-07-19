@@ -1,0 +1,1 @@
+This was the first meeting held by The Things Network
